@@ -1,0 +1,9 @@
+# Configuration non sensible, injectée dans les Pods
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: uniflow-config
+  namespace: uniflow
+data:
+  POSTGRES_DB: uniflow
+  DB_URL: jdbc:postgresql://postgres:5432/uniflow
