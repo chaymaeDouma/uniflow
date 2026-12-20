@@ -1,4 +1,5 @@
-# UniFlow — Plateforme universitaire de gestion
+# UniFlow — Plateforme universitaire de suivi des formations
+
 ![CI](https://github.com/chaymaeDouma/uniflow/actions/workflows/ci.yml/badge.svg)
 
 UniFlow est une API REST qui gère les **étudiants**, les **formations** et les **inscriptions**.
