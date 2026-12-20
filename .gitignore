@@ -1,0 +1,16 @@
+# Compilation Maven
+target/
+
+# Secrets : ne jamais versionner
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Divers
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
