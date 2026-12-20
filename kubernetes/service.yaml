@@ -1,0 +1,12 @@
+# Adresse stable de l'API dans le cluster (accès local : kubectl port-forward)
+apiVersion: v1
+kind: Service
+metadata:
+  name: uniflow
+  namespace: uniflow
+spec:
+  selector:
+    app: uniflow
+  ports:
+    - port: 8080
+      targetPort: 8080
