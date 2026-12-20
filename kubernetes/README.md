@@ -1,5 +1,16 @@
 # Déploiement de UniFlow sur Kubernetes (Minikube)
 
+## Variante utilisée pour la démonstration : Kubernetes de Docker Desktop
+
+Minikube a échoué sur le poste de démonstration (système de fichiers en lecture seule après une mise en pause de Docker Desktop). Le déploiement a donc été réalisé sur le cluster Kubernetes intégré à Docker Desktop (kubeadm), avec exactement les mêmes manifestes. Seules deux étapes changent :
+
+| Étape | Minikube | Docker Desktop |
+| --- | --- | --- |
+| 1. Démarrer le cluster | `minikube start --driver=docker --cpus=2 --memory=4096` | Docker Desktop → Kubernetes → Create cluster (Kubeadm), puis `kubectl config use-context docker-desktop` |
+| 2. Construire l'image | `minikube image build -t uniflow:1.0 .` | `docker build -t uniflow:1.0 .` |
+
+Les étapes 3 à 11 ci-dessous sont identiques. Pour la mise à jour progressive sans reconstruire l'image : `docker tag uniflow:1.0 uniflow:1.1`.
+
 Toutes les commandes se lancent depuis la racine du projet, dans PowerShell.
 
 ## 1. Démarrer le cluster
