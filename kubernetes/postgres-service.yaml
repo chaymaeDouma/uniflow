@@ -1,0 +1,14 @@
+# Service "headless" du StatefulSet PostgreSQL.
+# L'application joint la base à l'adresse postgres:5432 (non exposée hors du cluster).
+apiVersion: v1
+kind: Service
+metadata:
+  name: postgres
+  namespace: uniflow
+spec:
+  clusterIP: None
+  selector:
+    app: postgres
+  ports:
+    - port: 5432
+      targetPort: 5432
