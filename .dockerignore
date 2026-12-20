@@ -1,0 +1,11 @@
+.git
+.github
+.gitignore
+.env
+.idea
+.vscode
+target
+kubernetes
+docs
+*.log
+*.md
